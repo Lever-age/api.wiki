@@ -45,20 +45,20 @@ Specifies all information available associated with a particular campaign
 
 ## /campaigns/
 
-Returns an array of campaign objects
+Returns an array of all campaign objects
 
 ## /campaigns/info
 
-Returns an array of campaign info objects
+Returns an array of all campaign info objects
 
 ## /campaigns/:id
 
-Returns the campaign object for campaign with specified id
+Returns the campaign object associated with campaign of specified id
 
 ## /campaigns/:id/candidate
 
 Returns the candidate info object for the candidate associated with
-the campaign of the specified id
+the campaign of specified id
 
 ## /campaigns/:id/contributions
 
@@ -70,7 +70,7 @@ Returns the campaign info object associated with the campaign of specified id
 
 ## /candidates/
 
-Returns an array of candidate objects
+Returns an array of all candidate objects
 
 ## /candidates/:id
 
@@ -78,8 +78,8 @@ Returns the candidate object associated with candidate of specified id
 
 ## /candidates/:id/campaigns
 
-Returns an array of all campaign objects associated with candidate of specified id
+Returns an array of campaign objects associated with candidate of specified id
 
 ## /candidates/:id/campaigns/info
 
-Returns an array of all campaign info objects associate with candidate of specified id
+Returns an array of campaign info objects associate with candidate of specified id
