@@ -1,3 +1,17 @@
+# Objects
+
+## Campaign
+
+## Campaign info
+
+## Campaign summary
+
+## Candidate
+
+## Candidate info
+
+# End points
+
 ## /campaigns/
 
 Returns an array of campaign objects
