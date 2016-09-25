@@ -27,7 +27,8 @@ Specifies all information available associated with a particular campaign
 ## Campaign summary
 
 - **campaign_id** (*integer*): Unique identifier of campaign contribution was made to
-- **summary_level** (*string*): 
+- **summary_level** (*string*): A key which distinguishes the summary object from other 
+  summary objects associated with the same campaign id
 - **summary_value** (*number*): Numeric value of summary object
 - **summary_type** (*string*): Type of information represented by summary object
 
