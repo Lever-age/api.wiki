@@ -2,13 +2,40 @@
 
 ## Campaign
 
+Specifies all information available associated with a particular campaign
+
+- **campaign_id** (*integer*): Unique campaign identifier
+- **election_year** (*integer*): Calendar year in which campaign was run
+- **election_cycle** (*string*): One of "primary" or "general", specifying which 
+  election cycle the campaign was run in
+- **candidate_id** (*integer*): Unique identifier of candidate associated with campaign
+- **candidate_position** (*string*): Name of office which candidate is running campaign to occupy
+- **candidate_party** (*string*): Political party with which candidate associated with in this campaign
+- **candidate_name** (*string*): Full name of candidate
+- **campaign_contributions** (*array*): Array of campaign contribution objects associated with this campaign
+
 ## Campaign info
 
-## Campaign summary
+- **campaign_id** (*integer*): Unique campaign identifier
+- **election_year** (*integer*): Calendar year in which campaign was run
+- **election_cycle** (*string*): One of "primary" or "general", specifying which 
+  election cycle the campaign was run in
+- **candidate_id** (*integer*): Unique identifier of candidate associated with campaign
+- **candidate_position** (*string*): Name of office which candidate is running campaign to occupy
+- **candidate_party** (*string*): Political party with which candidate associated with in this campaign
+
+## Campaign contribution
+
+- **campaign_id**
+- **donation_amount**
+- **donation_count**
 
 ## Candidate
 
 ## Candidate info
+
+- **candidate_id**
+- **candidate_name**
 
 # End points
 
@@ -29,9 +56,9 @@ Returns the campaign object for campaign with specified id
 Returns the candidate info object for the candidate associated with
 the campaign of the specified id
 
-## /campaigns/:id/donations
+## /campaigns/:id/contributions
 
-Returns the campaign summary object associated with the campaign of specified id
+Returns an array of campaign contribution objects associated with the campaign of specified id
 
 ## /campaigns/:id/info
 
