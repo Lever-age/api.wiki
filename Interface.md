@@ -12,7 +12,7 @@ Specifies all information available associated with a particular campaign
 - **candidate_position** (*string*): Name of office which candidate is running campaign to occupy
 - **candidate_party** (*string*): Political party with which candidate associated with in this campaign
 - **candidate_name** (*string*): Full name of candidate
-- **campaign_contributions** (*array*): Array of campaign contribution objects associated with this campaign
+- **campaign_summary** (*array*): Array of campaign summary objects associated with this campaign
 
 ## Campaign info
 
@@ -24,11 +24,12 @@ Specifies all information available associated with a particular campaign
 - **candidate_position** (*string*): Name of office which candidate is running campaign to occupy
 - **candidate_party** (*string*): Political party with which candidate associated with in this campaign
 
-## Campaign contribution
+## Campaign summary
 
 - **campaign_id** (*integer*): Unique identifier of campaign contribution was made to
-- **donation_amount** (*float*): Upper end of contribution bin
-- **donation_count** (*integer*): Number of donations in this bin
+- **summary_level** 
+- **summary_value**
+- **summary_type**
 
 ## Candidate
 
@@ -60,9 +61,9 @@ Returns the [campaign object](#campaign) associated with campaign of specified i
 Returns the [candidate info object](#candidate-info) for the candidate associated with
 the campaign of specified id
 
-## /campaigns/:id/contributions
+## /campaigns/:id/summary
 
-Returns an array of [campaign contribution objects](#campaign-contribution) associated with the campaign of specified id
+Returns an array of [campaign summary objects](#campaign-summary) associated with the campaign of specified id
 
 ## /campaigns/:id/info
 
