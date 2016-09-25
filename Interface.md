@@ -26,16 +26,20 @@ Specifies all information available associated with a particular campaign
 
 ## Campaign contribution
 
-- **campaign_id**: Unique identifier of campaign contribution was made to
-- **donation_amount**: Upper end of contribution bin
-- **donation_count**: Number of donations in this bin
+- **campaign_id** (*integer*): Unique identifier of campaign contribution was made to
+- **donation_amount** (*float*): Upper end of contribution bin
+- **donation_count** (*integer*): Number of donations in this bin
 
 ## Candidate
 
+- **candidate_id** (*integer*): Unique identifier for this candidate
+- **candidate_name** (*string*): Human name of this candidate
+- **campaigns** (*array*): Array of campaign objects associated with this candidate
+
 ## Candidate info
 
-- **candidate_id**: Unique identifier associated with candidate
-- **candidate_name**: Human name of candidate
+- **candidate_id** (*integer*): Unique identifier associated with candidate
+- **candidate_name** (*string*): Human name of candidate
 
 # End points
 
