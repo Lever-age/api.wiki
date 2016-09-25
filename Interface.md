@@ -57,29 +57,29 @@ Returns the [campaign object](#campaign) associated with campaign of specified i
 
 ## /campaigns/:id/candidate
 
-Returns the candidate info object for the candidate associated with
+Returns the [candidate info object](#candidate-info) for the candidate associated with
 the campaign of specified id
 
 ## /campaigns/:id/contributions
 
-Returns an array of campaign contribution objects associated with the campaign of specified id
+Returns an array of [campaign contribution objects](#campaign-contribution) associated with the campaign of specified id
 
 ## /campaigns/:id/info
 
-Returns the campaign info object associated with the campaign of specified id
+Returns the [campaign info object](#campaign-info) associated with the campaign of specified id
 
 ## /candidates/
 
-Returns an array of all candidate objects
+Returns an array of all [candidate objects](#candidate)
 
 ## /candidates/:id
 
-Returns the candidate object associated with candidate of specified id
+Returns the [candidate object](#candidate) associated with candidate of specified id
 
 ## /candidates/:id/campaigns
 
-Returns an array of campaign objects associated with candidate of specified id
+Returns an array of [campaign](#campaign) objects associated with candidate of specified id
 
 ## /candidates/:id/campaigns/info
 
-Returns an array of campaign info objects associate with candidate of specified id
+Returns an array of [campaign info](#campaign-info) objects associate with candidate of specified id
