@@ -27,9 +27,9 @@ Specifies all information available associated with a particular campaign
 ## Campaign summary
 
 - **campaign_id** (*integer*): Unique identifier of campaign contribution was made to
-- **summary_level** 
-- **summary_value**
-- **summary_type**
+- **summary_level** (*string*): 
+- **summary_value** (*number*): Numeric value of summary object
+- **summary_type** (*string*): Type of information represented by summary object
 
 ## Candidate
 
