@@ -5,3 +5,11 @@ To get started with using the API interface check out the [[complete interface d
 ## Contributing ##
 
 Contributions to the API should be made within the [[contributing guidelines|Contributing]]
+
+## Administration ##
+
+Documentation on configuring and maintaining API deployments is available in the [[administration document|Administration]]
+
+## Development ##
+
+Project design patterns are documented in the [[development document|Development]]
