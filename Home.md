@@ -8,7 +8,7 @@ Contributions to the API should be made within the [[contributing guidelines|Con
 
 ## Administration ##
 
-Documentation on configuring and maintaining API deployments is available in the [[administration document|Administration]]
+Documentation on configuring and maintaining an API deployment is available in the [[administration document|Administration]]
 
 ## Development ##
 
