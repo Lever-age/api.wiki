@@ -1,3 +1,5 @@
+The live instance of the Leverage API is currently available at http://api.leveragecampaignfinance.org
+
 ## Interface ##
 
 To get started with using the API interface check out the [[complete interface documentation|Interface]]
