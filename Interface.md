@@ -19,3 +19,15 @@
 #### /elections/
 
 ## Objects
+
+#### PoliticalDonation
+
+#### Race
+
+#### Candidate
+
+#### Committee
+
+#### Receipt
+
+#### Expenditure
