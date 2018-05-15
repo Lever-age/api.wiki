@@ -26,20 +26,28 @@
 
 #### Candidate
 
-#  Committee 
-
-Summarizes information about a specific committee. 
-## Fields:
-id - primary key
-### committee_name - official name
-### committee_slug - an id string which uniquely identify the committee
-### committee_description - description
-### donations_2015 - funds received by committee in 2015
-### donations_2016 - funds received by committee in 2016
-### donations_2017 - funds received by committee in 2017
-### donations_in_philly - funds received from donors in Philadelphia
-### donations_in_pa - funds received from donors in Pennsylvania
-### donations_out_pa - funds recived from donors outside of Pennsylvania
+# Committee 
+Summarizes information about a specific political campaign committee. Political campaign committee is necessary for a candidate to legally accept donations or spend money on his/her campaign
+### id
+primary key, unique identifier for each record in the table
+### committee_name
+Name under which committee is registered
+### committee_slug
+Id string which uniquely identifies the committee, a part of a URL that identifies a page in human-readable keywords, it is usually the end part of the URL
+### committee_description
+Describes the purpose of the committee
+### donations_2015
+Funds received by committee in 2015
+### donations_2016
+Funds received by committee in 2016
+### donations_2017
+Funds received by committee in 2017
+### donations_in_philly
+Funds received from donors in Philadelphia
+### donations_in_pa
+Funds received from donors in Pennsylvania
+### donations_out_pa
+Funds received from donors outside of Pennsylvania
 
 
 
