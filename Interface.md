@@ -37,17 +37,17 @@ Id string which uniquely identifies the committee, a part of a URL that identifi
 ### committee_description
 Describes the purpose of the committee
 ### donations_2015
-Funds received by committee in 2015
+Donations usually come from individuals, other committees or PAC. Funds received by committee in 2015
 ### donations_2016
-Funds received by committee in 2016
+Donations usually come from individuals, other committees or PAC. Funds received by committee in 2016
 ### donations_2017
-Funds received by committee in 2017
+Donations usually come from individuals, other committees or PAC. Funds received by committee in 2017
 ### donations_in_philly
-Funds received from donors in Philadelphia
+Donations usually come from individuals, other committees or PAC. Funds received from donors in Philadelphia
 ### donations_in_pa
-Funds received from donors in Pennsylvania
+Donations usually come from individuals, other committees or PAC. Funds received from donors in Pennsylvania
 ### donations_out_pa
-Funds received from donors outside of Pennsylvania
+Donations usually come from individuals, other committees or PAC. Funds received from donors outside of Pennsylvania
 
 
 
