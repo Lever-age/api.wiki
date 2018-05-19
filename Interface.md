@@ -39,12 +39,13 @@ Middle name of the candidate
 ### name_last
 Last name of the candidate
 ### name_suffix
+name suffix
 ### slug
 Id string which uniquely identifies the candidate, a part of a URL that identifies a page in human-readable keywords, it is usually the end part of the URL
 ### website
-Candidate's website if there is any
+Candidate's website if any
 ### social_blob
-Candidate's social blog if there is any
+Candidate's social blog if any
 ### is_active
 ?
 ### candidate_order
