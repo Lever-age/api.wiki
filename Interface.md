@@ -24,12 +24,35 @@
 
 #### Race
 
-#### Candidate
+# Candidate
+Information about political candidate who campaigned for local or state office in a general, primary or special election
+### id
+Primary key, unique identifier for each record in the table
+### fec_id
+?
+### district
+A territorial subdivision for electing members to a legislative body
+### name_first
+First name of the candidate
+### name_middle
+Middle name of the candidate
+### name_last
+Last name of the candidate
+### name_suffix
+### slug
+Id string which uniquely identifies the candidate, a part of a URL that identifies a page in human-readable keywords, it is usually the end part of the URL
+### website
+Candidate's website if there is any
+### social_blob
+Candidate's social blog if there is any
+### is_active
+
+### candidate_order
 
 # Committee 
 Summarizes information about a specific political campaign committee. Political campaign committee is necessary for a candidate to legally accept donations or spend money on his/her campaign
 ### id
-primary key, unique identifier for each record in the table
+Primary key, unique identifier for each record in the table
 ### committee_name
 Name under which committee is registered
 ### committee_slug
