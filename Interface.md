@@ -22,7 +22,35 @@
 
 #### PoliticalDonation
 
-#### Race
+# Race
+
+id
+election_type
+Primary or general elections
+election_year
+Year election took place
+election_date
+Date of election
+seat_status
+Filled or open
+race_order
+?
+race_name
+Name of a position or political office that candidates are running for in this particular elections
+race_district
+District name where the elections take place
+race_description
+Description of a position or political office that candidates are running for in this particular elections
+num_candidates
+Number of candidates who participate in this particular elections
+parties_short_text
+?
+slug
+Id string which uniquely identifies the race, a part of a URL that identifies a page in human-readable keywords, it 
+is_statewide
+?
+area
+?
 
 # Candidate
 Information about political candidate who campaigned for local or state office in a general, primary or special election
