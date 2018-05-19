@@ -22,6 +22,29 @@
 
 #### PoliticalDonation
 
+id
+is_annonymous
+contributor_id
+contributor
+contributor_type_id
+contributor_type
+contribution_type_id
+contribution_type
+committee_id
+committee
+filing_period_id
+filing_period
+employer_name_id
+employer_name
+employer_occupation_id
+employer_occupation
+donation_date
+donation_amount
+provided_name
+provided_address
+is_fixed_asset
+
+
 # Race
 
 ### id
