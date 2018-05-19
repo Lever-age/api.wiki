@@ -20,49 +20,49 @@
 
 ## Objects
 
-#### PoliticalDonation
+# PoliticalDonation
 Voluntary gift made to a political committee to support specific candidate or party
-id
+### id
 Primary key, unique identifier for each record in the table
-is_annonymous
+### is_annonymous
 Whether donation is anonymous vs not
-contributor_id
+### contributor_id
 Primary key, unique identifier for a contributor who made donation
-contributor
+### contributor
 Contributor name
-contributor_type_id
+### contributor_type_id
 Primary key, unique identifier for a contributor type who made donation
-contributor_type
+### contributor_type
 ?
-contribution_type_id
+### contribution_type_id
 Primary key, unique identifier for a contribution type
-contribution_type
+### contribution_type
 ?
-committee_id
+### committee_id
 Primary key, unique identifier for a committee to which donation was made
-committee
+### committee
 ?
-filing_period_id
+### filing_period_id
 ?
-filing_period
+### filing_period
 ?
-employer_name_id
+### employer_name_id
 Primary key, unique identifier for a employer of the contributor who made donation
-employer_name
+### employer_name
 An employer name of the contributor who made donation
-employer_occupation_id
+### employer_occupation_id
 Primary key, unique identifier for an employer occupation
-employer_occupation
+### employer_occupation
 Employer occupation
-donation_date
+### donation_date
 Date when donation was made
-donation_amount
+### donation_amount
 Donation amount
-provided_name
+### provided_name
 Contributor name provided
-provided_address
+### provided_address
 Contributor address provided
-is_fixed_asset
+### is_fixed_asset
 ?
 
 
