@@ -46,9 +46,9 @@ Candidate's website if there is any
 ### social_blob
 Candidate's social blog if there is any
 ### is_active
-
+?
 ### candidate_order
-
+?
 # Committee 
 Summarizes information about a specific political campaign committee. Political campaign committee is necessary for a candidate to legally accept donations or spend money on his/her campaign
 ### id
