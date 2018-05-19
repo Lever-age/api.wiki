@@ -24,32 +24,33 @@
 
 # Race
 
-id
-election_type
+### id
+Primary key, unique identifier for each record in the table
+### election_type
 Primary or general elections
-election_year
+### election_year
 Year election took place
-election_date
+### election_date
 Date of election
-seat_status
+### seat_status
 Filled or open
-race_order
+### race_order
 ?
-race_name
+### race_name
 Name of a position or political office that candidates are running for in this particular elections
-race_district
+### race_district
 District name where the elections take place
-race_description
+### race_description
 Description of a position or political office that candidates are running for in this particular elections
-num_candidates
+### num_candidates
 Number of candidates who participate in this particular elections
-parties_short_text
+### parties_short_text
 ?
-slug
+### slug
 Id string which uniquely identifies the race, a part of a URL that identifies a page in human-readable keywords, it 
-is_statewide
+### is_statewide
 ?
-area
+### area
 ?
 
 # Candidate
