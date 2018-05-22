@@ -122,7 +122,7 @@ Candidate's social blog if any
 ### is_active
 Currently unused
 ### candidate_order
-....
+Custom order field related to current candidate popularity would be used for ordering candidates on the website
 # Committee 
 Summarizes information about a specific political campaign committee. Political campaign committee is necessary for a candidate to legally accept donations or spend money on his/her campaign
 ### id
