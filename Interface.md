@@ -33,19 +33,19 @@ Contributor name
 ### contributor_type_id
 Primary key, unique identifier for a contributor type who made donation
 ### contributor_type
-?
+Currently unused
 ### contribution_type_id
 Primary key, unique identifier for a contribution type
 ### contribution_type
-?
+Label that Philadelphia government assigns to every contribution
 ### committee_id
 Primary key, unique identifier for a committee to which donation was made
 ### committee
-?
+Committee that filed donation
 ### filing_period_id
-?
+Id of the period when donation was made
 ### filing_period
-?
+Period when donation was made (could be prior or after elections)
 ### employer_name_id
 Primary key, unique identifier for a employer of the contributor who made donation
 ### employer_name
@@ -63,7 +63,7 @@ Contributor name provided
 ### provided_address
 Contributor address provided
 ### is_fixed_asset
-?
+Description is pending
 
 
 # Race
@@ -102,7 +102,7 @@ Information about political candidate who campaigned for local or state office i
 ### id
 Primary key, unique identifier for each record in the table
 ### fec_id
-?
+Currently unused, placeholder for national candidates (US House, Senate and President)
 ### district
 A territorial subdivision for electing members to a legislative body
 ### name_first
@@ -120,9 +120,9 @@ Candidate's website if any
 ### social_blob
 Candidate's social blog if any
 ### is_active
-?
+Currently unused
 ### candidate_order
-?
+....
 # Committee 
 Summarizes information about a specific political campaign committee. Political campaign committee is necessary for a candidate to legally accept donations or spend money on his/her campaign
 ### id
