@@ -4,7 +4,19 @@
 
 #### /candidates
 
-#### /contributions
+## /contributions
+Summarizes donations based on either race or candidate information. User provides race_id, race_slug, candidate_id, or candidate_slug in a request. Donations are summarized in the following way:
+* total_money_donated
+* total_money_donated_by_year
+* total_money_in_philly
+* total_money_out_philly
+* total_money_in_pa
+* total_money_out_pa
+* total_money_spent
+* top_donors
+* donations_by_zipcode
+* donations_by_ward
+This information is sent back in a json format
 
 #### /advanced-search/
 
