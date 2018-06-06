@@ -4,7 +4,7 @@
 
 #### /candidates
 
-## /contributions
+#### /contributions
 Summarizes donations based on either race or candidate information. User provides race_id, race_slug, candidate_id, or candidate_slug in a request. Donations are summarized in the following way:
 * total_money_donated
 * total_money_donated_by_year
