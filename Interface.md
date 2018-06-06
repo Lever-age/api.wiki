@@ -16,7 +16,8 @@ Summarizes donations based on either race or candidate information. User provide
 * top_donors
 * donations_by_zipcode
 * donations_by_ward
--This information is sent back in a json format
+
+This information is sent back in a json format
 
 #### /advanced-search/
 
