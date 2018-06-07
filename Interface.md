@@ -85,36 +85,22 @@ Contributor address provided
 Description is pending
 
 
-# Race
+#### Race
 
-### id
-Primary key, unique identifier for each record in the table
-### election_type
-Primary or general elections
-### election_year
-Year election took place
-### election_date
-Date of election
-### seat_status
-Filled or open
-### race_order
-Custom order field related to current race popularity would be used for ordering races on the website
-### race_name
-Name of a position or political office that candidates are running for in this particular elections
-### race_district
-District name where the elections take place
-### race_description
-Description of a position or political office that candidates are running for in this particular elections
-### num_candidates
-Number of candidates who participate in this particular elections
-### parties_short_text
-Political party name
-### slug
-Id string which uniquely identifies the race, a part of a URL that identifies a page in human-readable keywords, it 
-### is_statewide
-Statewide or not
-### area
-Currently unused
+- **id**: Primary key, unique identifier for each record in the table
+- **election_type**: Primary or general elections
+- **election_year**: Year election took place
+- **election_date**: Date of election
+- **seat_status**: Filled or open
+- **race_order**: Custom order field related to current race popularity would be used for ordering races on the website
+- **race_name**: Name of a position or political office that candidates are running for in this particular elections
+- **race_district**: District name where the elections take place
+- **race_description**: Description of a position or political office that candidates are running for in this particular elections
+- **num_candidates**: Number of candidates who participate in this particular elections
+- **parties_short_text**: Political party name
+- **slug**: Id string which uniquely identifies the race, a part of a URL that identifies a page in human-readable keywords, it 
+- **is_statewide**: Statewide or not
+- **area**: Currently unused
 
 #### Candidate
 
