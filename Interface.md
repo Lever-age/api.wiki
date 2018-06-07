@@ -116,32 +116,22 @@ Statewide or not
 ### area
 Currently unused
 
-# Candidate
+#### Candidate
+
 Information about political candidate who campaigned for local or state office in a general, primary or special election
-### id
-Primary key, unique identifier for each record in the table
-### fec_id
-Currently unused, placeholder for national candidates (US House, Senate and President)
-### district
-A territorial subdivision for electing members to a legislative body
-### name_first
-First name of the candidate
-### name_middle
-Middle name of the candidate
-### name_last
-Last name of the candidate
-### name_suffix
-name suffix
-### slug
-Id string which uniquely identifies the candidate, a part of a URL that identifies a page in human-readable keywords, it is usually the end part of the URL
-### website
-Candidate's website if any
-### social_blob
-Candidate's social blog if any
-### is_active
-Currently unused
-### candidate_order
-Custom order field related to current candidate popularity would be used for ordering candidates on the website
+
+- **id**: Primary key, unique identifier for each record in the table
+- **fec_id**: Currently unused, placeholder for national candidates (US House, Senate and President)
+- **district**: A territorial subdivision for electing members to a legislative body
+- **name_first**: First name of the candidate
+- **name_middle**: Middle name of the candidate
+- **name_last**: Last name of the candidate
+- **name_suffix**: name suffix
+- **slug**: Id string which uniquely identifies the candidate, a part of a URL that identifies a page in human-readable keywords, it is usually the end part of the URL
+- **website**: Candidate's website if any
+- **social_blob**: Candidate's social blog if any
+- **is_active**: Currently unused
+- **candidate_order**: Custom order field related to current candidate popularity would be used for ordering candidates on the website
 
 #### Committee
 
