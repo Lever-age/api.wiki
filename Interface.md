@@ -1,6 +1,24 @@
 ## Endpoints
 
 #### /races
+Summarizes donations based on either race or election information. User may provide the following in a request:
+* race_id
+* race_slug
+* election_type
+* election_year
+
+Donations are summarized in the following way:
+* number of candidates
+* total_money_donated
+* total_money_donated_by_year
+* total_money_in_philly
+* total_money_out_philly
+* total_money_in_pa
+* total_money_out_pa
+* total_money_spent
+* top_donors
+
+This information is sent back in a json format
 
 #### /candidates
 Summarizes donations to candidates based on either race or candidate information. User may provide the following in a request:
