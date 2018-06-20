@@ -7,7 +7,7 @@ Summarizes donations based on either race or election information. User may prov
 * election_type
 * election_year
 
-Donations are summarized in the following way:
+Information is summarized in the following way:
 * number of candidates
 * total_money_donated
 * total_money_donated_by_year
