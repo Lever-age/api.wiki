@@ -97,7 +97,7 @@ Voluntary gift made to a political committee to support specific candidate or pa
 - **donation_amount**: Donation amount
 - **provided_name**: Contributor name provided
 - **provided_address**: Contributor address provided
-- **is_fixed_asset**: Description is pending
+- **is_fixed_asset**: Whether donation is a monetary vs non-monetary asset
 
 
 #### Race
