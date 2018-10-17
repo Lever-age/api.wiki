@@ -8,15 +8,24 @@ Summarizes donations based on either race or election information. User may prov
 * election_year
 
 Information is summarized in the following way:
-* number of candidates
-* total_money_donated
-* total_money_donated_by_year
-* total_money_in_philly
-* total_money_out_philly
-* total_money_in_pa
-* total_money_out_pa
-* total_money_spent
+* race_district
+* in_pa_donations_by_year (2017, 2018 and total)
+* seat_status
+* election_year
+* parties_short_text
+* area
+* race_order
+* election_type
+* race_name
+* out_of_pa_donations_by_year (2017, 2018 and total)
+* donations_by_year (2017, 2018 and total)
+* race_description
 * top_donors
+* election_date
+* is_statewide
+* id
+* slug
+* num_candidates
 
 This information is sent back in a json format
 
