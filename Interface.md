@@ -37,6 +37,17 @@ Summarizes donations to candidates based on either race or candidate information
 * candidate_slug
 
 Donations are summarized in the following way:
+* in_pa_donations_by_year (2017, 2018 and total)
+* social_blob
+* slug
+* name_suffix
+* name_last
+* is_active
+* id
+* fec_id
+* * committee_description
+* * committee_slug
+
 * total_money_donated
 * total_money_donated_by_year
 * total_money_in_philly
