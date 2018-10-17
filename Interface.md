@@ -37,30 +37,40 @@ Summarizes donations to candidates based on either race or candidate information
 * candidate_slug
 
 Donations are summarized in the following way:
-* in_pa_donations_by_year (2017, 2018 and total)
+* id
 * social_blob
 * slug
 * name_suffix
 * name_last
 * is_active
-* id
 * fec_id
-*     committees:
+* committees:
 * * committee_description
 * * committee_slug
 * * id
 * * committee_name
 * name_first
-
-
-
-* total_money_donated
-* total_money_donated_by_year
-* total_money_in_philly
-* total_money_out_philly
-* total_money_in_pa
-* total_money_out_pa
-* total_money_spent
+* candidacies:
+* * id
+* * outcome
+* * candidacy_order
+* * candidacy_type
+* * race_id
+* * slug
+* * party_id
+* * candidate_id
+* * party:
+* * * party_order
+* * * party_name
+* * * id
+* * * slug
+* in_pa_donations_by_year (2017, 2018 and total)
+* out_of_pa_donations_by_year (2017, 2018 and total)
+* donations_by_year (2017, 2018 and total)
+* name_middle
+* website
+* candidate_order
+* district
 
 This information is sent back in a json format
 
