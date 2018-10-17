@@ -45,8 +45,8 @@ Donations are summarized in the following way:
 * is_active
 * id
 * fec_id
-* * committee_description
-* * committee_slug
+** committee_description
+** committee_slug
 
 * total_money_donated
 * total_money_donated_by_year
