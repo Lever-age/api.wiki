@@ -44,12 +44,12 @@ Donations are summarized in the following way:
 * name_last
 * is_active
 * fec_id
+* name_first
 * committees:
 * * committee_description
 * * committee_slug
 * * id
 * * committee_name
-* name_first
 * candidacies:
 * * id
 * * outcome
